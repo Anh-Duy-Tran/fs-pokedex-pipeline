@@ -13,6 +13,6 @@ Run `npm install` to install dependencies.
 - `npm run build` creates the production build.
 - `npm run start-prod` serves the production build.
 
-## Deployment
+## CI/CD
 
-The app is deployed on Render from the `main` branch after the checks pass.
+Pull requests run the build, lint, unit, and browser tests. Merging to `main` triggers a Render deployment after those checks pass.
